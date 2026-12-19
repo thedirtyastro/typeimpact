@@ -1,0 +1,6 @@
+{
+  "name": "TYPEIMPACT",
+  "description": "High-impact 3D arcade typing game with destructible extruded typography, mechanical keyboard feedback, combo multipliers, and physics-driven particle effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
